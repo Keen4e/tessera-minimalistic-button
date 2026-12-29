@@ -1,0 +1,18 @@
+{
+  "_meta": { "name": "Deutsch" },
+  "screen": {
+    "choose": "Entität wählen"
+  },
+  "app": {
+    "name": "Minimalistic Button",
+    "summary": "Minimalistischer Schalter: der Entitätsname über einer dünnen Linie, die bei Aktivierung leuchtet; bei langem Namen zweizeilig oder als Laufschrift.",
+    "tile_name": "Minimalistic Button",
+    "tile_example": "Schreibtischheizung",
+    "label_entity": "Entität",
+    "label_entity_hint": "Namen eintippen zum Suchen und automatisch Auswählen (Schalter, Licht, Input-Boolean, Ventilator).",
+    "label_text": "Text",
+    "label_text_hint": "Optional: ersetzt den Namen der Entität über der Linie.",
+    "label_inset": "Randabstand",
+    "label_inset_hint": "Abstand der Linie zu jeder Seite in Prozent. Standard: 20 %."
+  }
+}
