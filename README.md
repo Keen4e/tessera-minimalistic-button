@@ -8,6 +8,10 @@ A minimalist button for switches, lights, input booleans and fans: instead of an
 2. In Layout, place the **Minimalistic Button** tile from the Plugins group.
 3. In the inspector, type into the **Entity** field to search and auto-select a switch, light, input boolean or fan. Optionally override the displayed text or change the side margin (default 20 %).
 
+## Tested on
+
+- Guition ESP32-S3-4848S040, 4.0 in, 480 × 480 px, 3 × 5 grid (firmware 0.78.0 / 0.79.0) — five panels in daily use (Bad, Schlafzimmer, Küche, Wohnzimmer, Terrasse), 50 tiles in total.
+
 ## Good to know
 
 - The name shown is Home Assistant's friendly name of the entity; the tile's own name is used as a fallback.

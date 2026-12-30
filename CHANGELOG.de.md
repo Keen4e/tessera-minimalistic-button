@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.1
+- Repository-Struktur korrigiert: alle Plugin-Dateien liegen jetzt im Wurzelverzeichnis (passend zu `path: .` im Community-Eintrag); keine verschachtelte Kopie mehr.
+
+## 0.4.0
+- Fix: der Randabstand der Linie beträgt jetzt `inset` % zu **jeder** Seite (Standard 20 % pro Seite) statt der Hälfte.
+- Getestete Boards in der README dokumentiert.
+- store.png mit Tesseras `tools/store_image.py` erzeugt.
+
 ## 0.3.0
 - Umbenennung in **Minimalistic Button** (Plugin und Kachel).
 - Lange Entitätsnamen werden jetzt bei vorhandener Höhe zweizeilig umgebrochen; ohne Platz läuft der Text als Laufschrift statt abgeschnitten zu werden.

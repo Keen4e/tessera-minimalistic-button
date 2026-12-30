@@ -30,7 +30,7 @@ class UnderlineTile : public tessera::Tile {
     near_h_ = std::max(core_h_ + 2, ui::px(7));
     wide_h_ = std::max(near_h_ + 4, ui::px(13));
     gap_ = std::max(6, ui::px(10));
-    line_w_ = width_ * (100 - inset_) / 100;
+    line_w_ = width_ * (100 - 2 * inset_) / 100;
     line_x_ = (width_ - line_w_) / 2;
 
     text_ = ui::label(c.parent, Font::TITLE, theme::INK);

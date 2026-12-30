@@ -1,7 +1,7 @@
 # A minimalist toggle button: the entity's name above a thin glowing underline.
 # Active: amber glow (theme::MARK_AMBER). Inactive: a quiet grey line (theme::SUBTLE).
 id: glow_underline
-version: 0.3.0
+version: 0.4.1
 api: "0.31"
 icon: format-underline
 maintainer: Keen4e

@@ -8,6 +8,10 @@ Ein minimalistischer Knopf für Schalter, Lichter, Input-Booleans und Ventilator
 2. Im Layout die Kachel **Minimalistic Button** aus der Plugins-Gruppe platzieren.
 3. Im Inspektor ins Feld **Entität** tippen, um einen Schalter, ein Licht, einen Input-Boolean oder einen Ventilator zu suchen und automatisch auszuwählen. Optional den angezeigten Text überschreiben oder den Randabstand ändern (Standard 20 %).
 
+## Getestet auf
+
+- Guition ESP32-S3-4848S040, 4,0 Zoll, 480 × 480 px, 3 × 5-Raster (Firmware 0.78.0 / 0.79.0) — fünf Panels im täglichen Betrieb (Bad, Schlafzimmer, Küche, Wohnzimmer, Terrasse), insgesamt 50 Kacheln.
+
 ## Gut zu wissen
 
 - Angezeigt wird der Friendly Name der Entität aus Home Assistant; als Fallback dient der Kachelname.
